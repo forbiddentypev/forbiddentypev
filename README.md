@@ -1,6 +1,7 @@
- <div align="center">
 
-# `FTYPEV`
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=42&duration=2800&pause=1000&color=FF8A35&center=true&vCenter=true&width=700&height=65&lines=FTYPEV;INDEPENDENT+SOFTWARE+ENGINEER;ENGINEERING+IDEAS+INTO+REALITY" />
 
 **INDEPENDENT SOFTWARE ENGINEER**
 
@@ -15,9 +16,11 @@ Building software, exploring systems, and creating tools that push beyond the or
 <img src="https://img.shields.io/badge/GAME_ENGINES-202020?style=flat-square&logo=unrealengine&logoColor=FF8A35" />
 <img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-202020?style=flat-square&logo=openai&logoColor=FF8A35" />
 
-</div>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,50:FF8A35,100:111111&height=6" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,50:FF8A35,100:111111&height=6&section=header" width="100%" />
+
+</div>
 
 <div align="center">
 
@@ -41,7 +44,9 @@ My primary language of interest is **C++**, especially where performance, memory
 
 > Not just using the tools. Understanding the machinery.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,50:FF8A35,100:111111&height=6" width="100%" />
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,50:FF8A35,100:111111&height=5" width="100%" />
+</div>
 
 <div align="center">
 
@@ -57,13 +62,17 @@ My primary language of interest is **C++**, especially where performance, memory
 | <img src="https://img.shields.io/badge/04-FF8A35?style=flat-square&labelColor=111111" /> **Developer Tools** | Software environments, workflows and engineering utilities. |
 | <img src="https://img.shields.io/badge/05-FF8A35?style=flat-square&labelColor=111111" /> **Software Architecture** | Modular systems, extensibility and maintainability. |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,50:FF8A35,100:111111&height=6" width="100%" />
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,50:FF8A35,100:111111&height=5" width="100%" />
+</div>
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/03-THE_WORKSHOP-FF8A35?style=for-the-badge&labelColor=111111" />
 
 ### IDEAS BECOME SYSTEMS HERE.
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2500&pause=900&color=FF8A35&center=true&vCenter=true&width=550&height=28&lines=DESIGNING+SYSTEMS;BUILDING+FOUNDATIONS;EXPLORING+NEW+POSSIBILITIES" />
 
 </div>
 
@@ -133,7 +142,9 @@ There is always another system to understand, another idea to test, and another 
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,50:FF8A35,100:111111&height=6" width="100%" />
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,50:FF8A35,100:111111&height=5" width="100%" />
+</div>
 
 <div align="center">
 
@@ -159,13 +170,17 @@ The objective isn't to reinvent everything.
 
 **It's to develop the knowledge and capability to build what is needed.**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,50:FF8A35,100:111111&height=6" width="100%" />
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,50:FF8A35,100:111111&height=5" width="100%" />
+</div>
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/05-TERMINAL_ACCESS-FF8A35?style=for-the-badge&labelColor=111111" />
 
 ### `$ ./ftypev --identity`
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2200&pause=700&color=FF8A35&center=true&vCenter=true&width=480&height=25&lines=INITIALIZING+FTYPEV...;LOADING+ENGINEERING+ENVIRONMENT...;SYSTEM+READY." />
 
 </div>
 
@@ -181,6 +196,7 @@ The objective isn't to reinvent everything.
 └──────────────────────────────────────────────┘
 
 $ ./ftypev --execute
+
 [ OK ] Explore.
 [ OK ] Experiment.
 [ OK ] Engineer.
@@ -189,8 +205,8 @@ $ ./ftypev --execute
 
 <div align="center">
 
-<a href="https://github.com/forbiddentypev?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-FF8A35?style=for-the-badge&logo=github&logoColor=111111" /></a>
-<a href="https://github.com/forbiddentypev?tab=projects"><img src="https://img.shields.io/badge/PROJECTS-202020?style=for-the-badge&logo=github&logoColor=FF8A35" /></a>
+<a href="https://github.com/Ftypev?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-FF8A35?style=for-the-badge&logo=github&logoColor=111111" /></a>
+<a href="https://github.com/Ftypev?tab=projects"><img src="https://img.shields.io/badge/PROJECTS-202020?style=for-the-badge&logo=github&logoColor=FF8A35" /></a>
 
 </div>
 
@@ -219,13 +235,15 @@ MISSION:
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,50:FF8A35,100:111111&height=10" width="100%" />
-
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,50:FF8A35,100:111111&height=10" width="100%" />
 
 <img src="https://img.shields.io/badge/FTYPEV-111111?style=for-the-badge&labelColor=FF8A35" />
 
 ### BUILT WITH CURIOSITY. DRIVEN BY ENGINEERING.
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=3000&pause=1000&color=FF8A35&center=true&vCenter=true&width=420&height=25&lines=OBSIDIAN+%26+ORANGE;INDEPENDENTLY+BUILT;ALWAYS+IN+DEVELOPMENT" />
 
 <sub>OBSIDIAN & ORANGE · INDEPENDENTLY BUILT · EST. 2026</sub>
 
